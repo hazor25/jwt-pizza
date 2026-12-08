@@ -248,7 +248,7 @@
 
 
 
-## Combined summary of learnings
+## Summary of learnings
 
 We both favored different strategies of attacking/penetrating each others sites but generally had successes with some bigger than others. I learned that it is important to not exclusively test verification by means of manual frontend iteraction because, although it may be niche and unfamiliar to interact with websites through CLI, it is still a valid manner of connection and as such still capable of inducing harm. We also learned about the importance of sanitizing inputs as inputs crazy and deceptive inputs may have interactions with certain tech stacks that are unpredictable and may harm the site and thus users.
 
